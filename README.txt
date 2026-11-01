@@ -2,7 +2,6 @@ Progetti: Polveri Sottili
 
 lo studente:
 - Nome e cognome: Tofek Mhograbi
-- Matricola: 756187
 
 1. Descrizione del Progetto:
 il Programma legge dei valori dall'utente (anno , settimana , valoriDiPolveri per una settimana intera) e calcolo il varlore massimo e il valore media.
